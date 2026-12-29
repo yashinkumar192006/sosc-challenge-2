@@ -98,6 +98,9 @@ The narrowing algorithm assumes that the selected behaviour changes consistently
 ```text
 sosc-challenge-2/
 ├── docs/
+│   ├── samples/
+│   │   ├── CampusNotes-sample-375.png
+│   │   └── CampusNotes-sample-376.png
 │   ├── ai-data-preview.png
 │   ├── ai-feature.png
 │   ├── ai-review-feedback.png
@@ -416,31 +419,39 @@ The availability of free AI models depends on OpenRouter service availability an
 
 ## 11. Application Screenshots
 
-The following screenshots demonstrate the application using a simulated responsive website testing scenario.
+In this simulated CampusNotes example, **Download PDF** disappears when the viewport shrinks by one pixel. The two sample images below show what to look for.
+
+| 375px · Missing | 376px · Visible |
+| --- | --- |
+| ![At 375 pixels, only Preview appears](docs/samples/CampusNotes-sample-375.png) | ![At 376 pixels, Download PDF appears next to Preview](docs/samples/CampusNotes-sample-376.png) |
+
+To repeat this short demo, use `https://example.com/notes` as a sample address and upload each image at its matching width. Use the images as the test evidence. The example address is a placeholder.
+
+This demo starts at 375px and 376px, so the app records two observations and goes straight to confirmation. The eight-observation walkthrough in Section 4 starts farther apart, at 360px and 424px.
 
 ### Width Testing and Observation History
 
-![Width Testing](docs/width-testing.png)
+![Observation history pairs the missing button with the 375px image and the visible button with the 376px image](docs/width-testing.png)
 
 ### Final Confirmation
 
-![Final Confirmation](docs/final-confirmation.png)
+![Both retests match the original observations at 375px and 376px](docs/final-confirmation.png)
 
 ### Independent Retest Card
 
-![Independent Retest Card](docs/retest-card.png)
+![Retest card gives both target widths without revealing the first tester’s results](docs/retest-card.png)
 
 ### AI Reviewer Data Preview
 
-![AI Data Preview](docs/ai-data-preview.png)
+![Preview of the two observations and confirmation statuses sent for review](docs/ai-data-preview.png)
 
 ### AI-Generated Bug Report Review
 
-![AI Bug Report Reviewer](docs/ai-feature.png)
+![The AI reviewer summarises both widths and the one-pixel change](docs/ai-feature.png)
 
 ### AI Suggestions and Reproducibility Feedback
 
-![AI Review Feedback](docs/ai-review-feedback.png)
+![Feedback asks which element changed and how the viewport was adjusted](docs/ai-review-feedback.png)
 
 ## 12. Privacy and Security
 
